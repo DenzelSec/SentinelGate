@@ -34,12 +34,13 @@ class POPIAScrubber:
             "PAYMENT_CARD_NUMBER": re.compile(
                 r"\b(?:\d{4}[-\s]?){3}\d{4}\b"
             ),
-            "SA_ID_NUMBER": re.compile(
-                r"\b\d{6}\d{4}[01]8\d\b"
+                       "SA_ID_NUMBER": re.compile(
+                r"\b\d{6}[-\s]?\d{4}[-\s]?[01]8\d\b"
             ),
-                        "SA_PHONE_NUMBER": re.compile(
-                r"\b0[678]\d[-\s]?\d{3}[-\s]?\d{4}\b"
+            "SA_PHONE_NUMBER": re.compile(
+                r"(?:\+27|0)[-\s]?[678]\d[-\s]?\d{3}[-\s]?\d{4}\b"
             ),
+
         }
 
     def scan_and_mask(self, text: str) -> DLPResult:
