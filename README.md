@@ -32,7 +32,7 @@ Built specifically to demonstrate practical **ICT Analyst, IT Governance, and Ju
 
 ```powershell
 # 1. Clone the repository
-git clone https://github.com
+[git clone https://github.com](https://github.com/DenzelSec/SentinelGate.git)
 cd SentinelGate
 
 # 2. Create and activate a virtual environment
